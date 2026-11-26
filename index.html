@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vaping Quiz</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="card">
+      <header class="top">
+        <h1>Vaping Quiz</h1>
+        <p id="score" class="score">Score: 0</p>
+      </header>
+
+      <p id="progress" class="progress">Question 1 of 3</p>
+      <h2 id="question">Vapes contain nicotine. True or false?</h2>
+
+      <div id="answers" class="answers">
+        <button class="answer">True</button>
+        <button class="answer">False</button>
+        <button class="answer">Not sure</button>
+      </div>
+
+      <p id="feedback" class="feedback hidden"></p>
+
+      <button id="next" class="next hidden">Next question →</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
